@@ -25,7 +25,9 @@ if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4) {
   throw new Error("POSTS.json must hold a \"posts\" list of 1 to 4 addresses");
 }
 
-const pattern = /^https:\/\/x\.com\/([A-Za-z0-9_]+)\/status\/(\d+)$/;
+// X share links often carry a query string (?s=20&t=...); accept and
+// ignore it, and treat addresses that differ only by it as duplicates.
+const pattern = /^https:\/\/x\.com\/([A-Za-z0-9_]+)\/status\/(\d+)(?:\?\S*)?$/;
 const handles = new Set<string>();
 const seen = new Set<string>();
 for (const post of posts) {
@@ -37,10 +39,11 @@ for (const post of posts) {
     throw new Error(`Not an X post address: ${post}`);
   }
   handles.add(match[1].toLowerCase());
-  if (seen.has(post)) {
+  const canonical = `https://x.com/${match[1].toLowerCase()}/status/${match[2]}`;
+  if (seen.has(canonical)) {
     throw new Error(`Duplicate post address: ${post}`);
   }
-  seen.add(post);
+  seen.add(canonical);
 }
 if (handles.size !== 1) {
   throw new Error("All posts must come from one X account");

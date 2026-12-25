@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X — 操作清单
 
+[![make.fun · boost-x-daily-20261224-2000](https://make.fun/badge/boost-x-daily-20261224-2000.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261224-2000/Q-zh-cloud/makefun-boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261224-2000/Q-zh-cloud/makefun-boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+
 - Bounty 页：https://make.fun/bounty/boost-x-daily-20261224-2000
 - 奖池：$100 USDC，50 个名额（第 1 名 $20，第 2 名 $11，第 3 名 $7，第 4 名 $5，第 5 名 $3，6–14 名各 $2，15–50 名各 $1）
 - 截止：**2026-12-26 04:00（Asia/Shanghai）**，即 2026-12-25 20:00 UTC。提交必须在此之前完成，越早交越好（只有提交之后你的帖子新增的互动计分）。
